@@ -4,7 +4,7 @@ import (
 	"context"
 	"testing"
 
-	"github.com/ermes-labs/api-go/api"
+	"github.com/my-ermes-labs/api-go/api"
 )
 
 // TestHelloName calls greetings.Hello with a name, checking

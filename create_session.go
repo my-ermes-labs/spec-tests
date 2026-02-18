@@ -4,7 +4,7 @@ import (
 	"context"
 	"testing"
 
-	"github.com/ermes-labs/api-go/api"
+	"github.com/my-ermes-labs/api-go/api"
 )
 
 func TestCreateSession[T api.Commands](t *testing.T, env Env[T]) {

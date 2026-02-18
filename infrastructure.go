@@ -4,8 +4,8 @@ import (
 	"context"
 	"testing"
 
-	"github.com/ermes-labs/api-go/api"
-	"github.com/ermes-labs/api-go/infrastructure"
+	"github.com/my-ermes-labs/api-go/api"
+	"github.com/my-ermes-labs/api-go/infrastructure"
 )
 
 var infra = infrastructure.Infrastructure{
